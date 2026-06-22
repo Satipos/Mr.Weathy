@@ -1,0 +1,6 @@
+{
+  "name": "Mr. Weahty",
+  "description": "Fun weather-checking game! Dress up your custom character based on weather forecasts, unlock stylish accessories, earn achievements, and compete with friends on the style leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
